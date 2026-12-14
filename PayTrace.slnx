@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PayTrace.Api/PayTrace.Api.csproj" />
+    <Project Path="src/PayTrace.Application/PayTrace.Application.csproj" />
+    <Project Path="src/PayTrace.Domain/PayTrace.Domain.csproj" />
+    <Project Path="src/PayTrace.Infrastructure/PayTrace.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PayTrace.Domain.Tests/PayTrace.Domain.Tests.csproj" />
+  </Folder>
+</Solution>

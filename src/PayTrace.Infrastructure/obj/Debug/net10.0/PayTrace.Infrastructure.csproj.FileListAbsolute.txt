@@ -1,0 +1,17 @@
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Infrastructure.deps.json
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Infrastructure.dll
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Infrastructure.pdb
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Application.dll
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Domain.dll
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Application.pdb
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/bin/Debug/net10.0/PayTrace.Domain.pdb
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.csproj.AssemblyReference.cache
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.AssemblyInfoInputs.cache
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.AssemblyInfo.cs
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.csproj.CoreCompileInputs.cache
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.F3224EBA.Up2Date
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.dll
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/refint/PayTrace.Infrastructure.dll
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/PayTrace.Infrastructure.pdb
+/home/lianthonygg/.local/share/Trash/files/paytrace-ai/paytrace-ai/src/PayTrace.Infrastructure/obj/Debug/net10.0/ref/PayTrace.Infrastructure.dll

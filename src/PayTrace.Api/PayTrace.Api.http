@@ -1,0 +1,6 @@
+@PayTrace.Api_HostAddress = http://localhost:5163
+
+GET {{PayTrace.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
